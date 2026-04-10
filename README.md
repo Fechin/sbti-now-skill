@@ -46,7 +46,23 @@ This repository is already structured as a skill root:
 - `agents/openai.yaml`
 - bundled `data/`, `scripts/`, and `references/`
 
-If your skill installer supports repository-root skills, install this repository directly.
+Recommended installation with `add-skill`:
+
+```bash
+npx add-skill https://github.com/Fechin/sbti-now-skill
+```
+
+On first run, `npx` may prompt to install the `add-skill` package before continuing:
+
+```text
+Need to install the following packages:
+add-skill@1.0.29
+Ok to proceed? (y)
+```
+
+After confirming with `y`, the installer will fetch this repository and add it as a skill.
+
+If your skill installer supports repository-root skills, you can also install this repository directly.
 
 If your installer only supports local skill folders, copy this repository into your host's skill directory and keep the current folder structure unchanged.
 
